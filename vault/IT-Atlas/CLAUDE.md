@@ -1,6 +1,6 @@
 # CLAUDE.md — IT Atlas
 
-You maintain the IT Atlas (originally the NOC Atlas): an Obsidian knowledge base of everyday IT troubleshooting and every technology a NOC (network operations center) engineer at an MSP works with. The owner is Rehan Khan, Advanced System Administrator at IT By Design. Accuracy matters more than volume: engineers act on these notes during incidents.
+You maintain the IT Atlas (originally the NOC Atlas): an Obsidian knowledge base of everyday IT troubleshooting and every technology a NOC (network operations center) engineer at an MSP works with. The owner is Rehan Khan, an Advanced System Administrator. Accuracy matters more than volume: engineers act on these notes during incidents.
 
 ## Structure
 | Folder | Holds | `type` |
